@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invoice Management</title>
+    <link rel="stylesheet" href="./invoice.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="dashboard-container">
+      <div class="side-bar-container">
+        <div class="top-container">
+          <div class="logo-container">
+            <img src="./images/Passpoint WhiteLogo 3.png" alt="logo image" />
+          </div>
+        </div>
+        <div class="middle-bottom-container">
+          <div class="menu-container">
+            <div class="first-menu-container">
+              <a href="#">
+                <div class="menu-item-container">
+                  <div class="menu-icon-container">
+                    <span class="material-symbols-outlined"> home </span>
+                  </div>
+                  <div class="menu-text-container">
+                    <p>Dashboard</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#">
+                <div class="menu-item-container">
+                  <div class="menu-icon-container">
+                    <span class="material-symbols-outlined">
+                      business_center
+                    </span>
+                  </div>
+                  <div class="menu-text-container">
+                    <p>Service Portfolio</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#">
+                <div class="menu-item-container">
+                  <div class="menu-icon-container">
+                    <span class="material-symbols-outlined"> storefront </span>
+                  </div>
+                  <div class="menu-text-container">
+                    <p>Store Front</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#">
+                <div class="menu-item-container">
+                  <div class="mennu-icon-container">
+                    <span class="material-symbols-outlined"> article </span>
+                  </div>
+                  <div class="mennu-text-container">
+                    <p>Invoice</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="second-menu-container">
+              <a href="#">
+                <div class="menu-item-container">
+                  <div class="menu-icon-container">
+                    <span class="material-symbols-outlined"> payments </span>
+                  </div>
+                  <div class="menu-text-container">
+                    <p>Payment Link</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#">
+                <div class="menu-item-container">
+                  <div class="menu-icon-container">
+                    <span class="material-symbols-outlined"> credit_card </span>
+                  </div>
+                  <div class="menu-text-container">
+                    <p>Cards</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#">
+                <div class="menu-item-container">
+                  <div class="menu-icon-container">
+                    <span class="material-symbols-outlined"> receipt </span>
+                  </div>
+                  <div class="menu-text-container">
+                    <p>Transaction</p>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#">
+                <div class="menu-item-container">
+                  <div class="menu-icon-container">
+                    <span class="material-symbols-outlined">
+                      account_balance_wallet
+                    </span>
+                  </div>
+                  <div class="menu-text-container">
+                    <p>Wallet</p>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <a href="#">
+            <div class="bottom-sidebar-container">
+              <div class="avatar-container">
+                <img
+                  src="./Images/Gemini_Generated_Image_8ojd408ojd408ojd.png"
+                  alt="profile"
+                />
+              </div>
+
+              <div class="username-container">
+                <p>Tolu Oyeh</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- right-side-body-container -->
+      <div class="body-container">
+        <div class="top-nav-bar-container"></div>
+        <div class="invoice-head-and-description-container">
+          <h4>Invoice</h4>
+          <p>List of all invoices</p>
+        </div>
+        <div class="horizontal-cards-container">
+          <div class="first-card-container">
+            <div class="icon-container">
+              <span class="material-symbols-outlined"> docs </span>
+            </div>
+            <div class="numbers-text-container">
+              <h1>345,898</h1>
+              <p>Total Invoices Generated</p>
+            </div>
+          </div>
+          <div class="second-card-container">
+            <div class="icon-container">
+              <span class="material-symbols-outlined"> docs </span>
+            </div>
+            <div class="numbers-text-container">
+              <h1>231,456</h1>
+              <p>Total paid Invoice</p>
+            </div>
+          </div>
+          <div class="third-card-container">
+            <div class="icon-container">
+              <span class="material-symbols-outlined"> docs </span>
+            </div>
+            <div class="numbers-text-container">
+              <h1>113,578</h1>
+              <p>Total Unpaid Invoice</p>
+            </div>
+          </div>
+          <div class="fourth-card-container">
+            <div class="icon-container">
+              <span class="material-symbols-outlined"> docs </span>
+            </div>
+            <div class="numbers-text-container">
+              <h1>26,890</h1>
+              <p>Total Overdue Invoice</p>
+            </div>
+          </div>
+        </div>
+        <div class="table-body-container">
+          <div class="table-top-horizontal-container">
+            <h6>All Invoices</h6>
+            <div class="lef-side-horizontal-container">
+              <div class="search-container">
+                <p>Search</p>
+                <span class="material-symbols-outlined"> search </span>
+              </div>
+              <div class="filter-container">
+                <p>Status</p>
+                <span class="material-symbols-outlined"> arrow_drop_down </span>
+              </div>
+              <div class="create-invoice-container">
+                <div class="plus-icon-container">
+                  <img src="./images/add.png" alt="icon" />
+                </div>
+
+                <p>Create New Invoice</p>
+              </div>
+            </div>
+          </div>
+          <div class="table-container">
+            <div class="headline-text-container">
+              <div class="invoice-number-container">
+                <p>INVOICE NUMBER</p>
+              </div>
+              <div class="name">
+                <p>NAME</p>
+              </div>
+              <div class="date">
+                <p>DATE</p>
+              </div>
+              <div class="due-date">
+                <p>DUE DATE</p>
+              </div>
+              <div class="amount">
+                <p>AMOUNT</p>
+              </div>
+              <div class="status">
+                <p>STATUS</p>
+              </div>
+            </div>
+            <div class="headlline-text-container">
+              <div class="invooice-number-container">
+                <p>7B235439-0001</p>
+              </div>
+              <div class="naame">
+                <p>Savannah Nguyen</p>
+              </div>
+              <div class="daate">
+                <p>21-03-2021</p>
+              </div>
+              <div class="duue-date">
+                <p>29-03-2021</p>
+              </div>
+              <div class="amoount">
+                <p>$9,700.00</p>
+              </div>
+              <div class="staatus">
+                <div class="paid-container">
+                  <p>Paid</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="headlline-text-container">
+              <div class="invooice-number-container">
+                <p>7B235439-0002</p>
+              </div>
+              <div class="naame">
+                <p>Afolabi David</p>
+              </div>
+              <div class="daate">
+                <p>22-03-2021</p>
+              </div>
+              <div class="duue-date">
+                <p>30-03-2021</p>
+              </div>
+              <div class="amoount">
+                <p>$5,700.00</p>
+              </div>
+              <div class="staatus">
+                <div class="paiid-container">
+                  <p>Unpaid</p>
+                </div>
+              </div>
+            </div>
+            <div class="headlline-text-container">
+              <div class="invooice-number-container">
+                <p>7B235439-0003</p>
+              </div>
+              <div class="naame">
+                <p>Hellen Jummy</p>
+              </div>
+              <div class="daate">
+                <p>08-04-2021</p>
+              </div>
+              <div class="duue-date">
+                <p>19-04-2021</p>
+              </div>
+              <div class="amoount">
+                <p>$3,200.00</p>
+              </div>
+              <div class="staatus">
+                <div class="paaid-container">
+                  <p>Overdue</p>
+                </div>
+              </div>
+            </div>
+            <div class="headlline-text-container">
+              <div class="invooice-number-container">
+                <p>7B235439-0004</p>
+              </div>
+              <div class="naame">
+                <p>Samuel Ojukwu</p>
+              </div>
+              <div class="daate">
+                <p>04-03-2021</p>
+              </div>
+              <div class="duue-date">
+                <p>20-04-2021</p>
+              </div>
+              <div class="amoount">
+                <p>$4,100.00</p>
+              </div>
+              <div class="staatus">
+                <div class="paid-container">
+                  <p>Paid</p>
+                </div>
+              </div>
+            </div>
+            <div class="headlline-text-container">
+              <div class="invooice-number-container">
+                <p>7B235439-0002</p>
+              </div>
+              <div class="naame">
+                <p>Tolulope Andrew</p>
+              </div>
+              <div class="daate">
+                <p>22-03-2021</p>
+              </div>
+              <div class="duue-date">
+                <p>30-03-2021</p>
+              </div>
+              <div class="amoount">
+                <p>$3,700.00</p>
+              </div>
+              <div class="staatus">
+                <div class="paiid-container">
+                  <p>Unpaid</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="table-bottom-horizontal-container">
+            <p>Showing 10 items out of 250 results found</p>
+            <div class="previous-next-container">
+              <p>Previous</p>
+              <div class="number-one-container">
+                <p>1</p>
+              </div>
+              <div class="number-two-container">
+                <p>2</p>
+              </div>
+              <div class="number-three-container">
+                <p>3</p>
+              </div>
+              <p>Next</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <input type="checkbox" id="drawer-toggle" class="drawer-toggle-input" />
+
+    <label for="drawer-toggle" class="drawer-toggle-label">☰ Open Form</label>
+    <form
+      class="drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+    >
+      <div class="top-icon-text-container">
+        <span class="material-symbols-outlined"> arrow_back </span>
+        <div class="dot-icon-option-container">
+          <span class="material-symbols-outlined"> more_vert </span>
+          <p>option</p>
+        </div>
+      </div>
+      <div class="invoice-text-sub-text-container">
+        <h4>Invoice</h4>
+        <p>Afolabi David>>Invoice details</p>
+      </div>
+      <div class="black-container">
+        <img src="./images/pattern.png" alt="pattern" />
+      </div>
+      <div class="afolabi-details-container">
+        <div class="afolabi-david-personal-details-container">
+          <div class="afolabi-unpaid-container">
+            <h4>Afolabi David</h4>
+            <div class="unpaid-container">
+              <p>Unpaid</p>
+            </div>
+          </div>
+          <div class="number">
+            <h6>7B235439-0002</h6>
+          </div>
+          <div class="contact-container">
+            <div class="email-container">
+              <span class="material-symbols-outlined"> mail </span>
+              <p>afolabidavid@gmail.com</p>
+            </div>
+            <div class="email-container">
+              <span class="material-symbols-outlined"> call </span>
+              <p>+2347034567890</p>
+            </div>
+          </div>
+        </div>
+        <div class="details-container">
+          <div class="first-horizontal-container">
+            <h6>Initiated By</h6>
+            <p>Fly & Soar Global</p>
+          </div>
+          <div class="first-horizontal-container">
+            <h6>Service Type</h6>
+            <p>FlightBookings</p>
+          </div>
+          <div class="first-horizontal-container">
+            <h6>Billing Address</h6>
+            <p>Victoria Island,Lagos,Nigeria</p>
+          </div>
+          <div class="first-horizontal-container">
+            <h6>Amount</h6>
+            <p>$5,700.00</p>
+          </div>
+          <div class="first-horizontal-container">
+            <h6>Issue Date</h6>
+            <p>23-12-2021</p>
+          </div>
+          <div class="first-horizontal-container">
+            <h6>Due Date</h6>
+            <p>23-12-2021</p>
+          </div>
+          <div class="first-horizontal-container">
+            <h6>Description</h6>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint. Velit officia consequat
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="invoice-container">
+        <h5>Invoice Items</h5>
+        <div class="tablle-container">
+          <div class="head-text-bold-container">
+            <h6>DESCRIPTION</h6>
+            <h6>AMOUNT</h6>
+            <h6>QTY</h6>
+            <h6>TOTAL PRICE</h6>
+          </div>
+          <div class="heaad-text-bold-container">
+            <p>Flights Ticket</p>
+            <p>$5,700.00</p>
+            <p>2</p>
+            <p>$5,700.00</p>
+          </div>
+          <div class="heaad-text-bold-container">
+            <p>Hotel Booking</p>
+            <p>$5,700.00</p>
+            <p>2</p>
+            <p>$5,700.00</p>
+          </div>
+          <div class="heaaad-text-bold-container">
+            <p class="bold">Total Amount</p>
+
+            <h3>$5,700.00</h3>
+          </div>
+        </div>
+      </div>
+    </form>
+  </body>
+</html>
